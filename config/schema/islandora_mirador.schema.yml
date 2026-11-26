@@ -38,7 +38,10 @@ islandora_mirador.settings:
 
 block.settings.mirador_block:
   type: block_settings
+  label: 'Mirador block settings'
   mapping:
     iiif_manifest_url:
       type: string
       label: 'URL pattern for the IIIF manifest.'
+  constraints:
+    FullyValidatable: ~
