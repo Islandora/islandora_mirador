@@ -37,7 +37,7 @@ islandora_mirador.settings:
       label: 'Dark theme secondary color'
 
 block.settings.mirador_block:
-  type: mapping
+  type: block_settings
   mapping:
     iiif_manifest_url:
       type: string
