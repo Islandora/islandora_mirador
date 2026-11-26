@@ -35,3 +35,10 @@ islandora_mirador.settings:
     mirador_theme_dark_secondary:
       type: color_hex
       label: 'Dark theme secondary color'
+
+block.settings.mirador_block:
+  type: mapping
+  mapping:
+    iiif_manifest_url:
+      type: string
+      label: 'URL pattern for the IIIF manifest.'
